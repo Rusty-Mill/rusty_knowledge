@@ -4,6 +4,8 @@ name: CI
 # rule depends on this workflow being the required status check — set it as required
 # under branch protection (see references/ci-and-branch-protection.md).
 on:
+  merge_group:
+    types: [checks_requested]
   pull_request:
   push:
     branches: [main]
